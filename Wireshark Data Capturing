@@ -1,0 +1,37 @@
+
+Introduction
+
+Internet Control Message Protocol (ICMP) works at the Network layer and is used by IP for many different services. It is a protocol used within IP networks to send control messages and error messages. Its messages are carried as IP packets.
+Lab Objective
+This lab session demonstrates the steps involved in understanding ICMP. Upon completion of this lab, you will be able to:
+
+    Use Wireshark to capture ICMP packets.
+    Analyze ICMP packets.
+
+Tools Used
+
+Wireshark is a popular and powerful network protocol analyzer. It allows you to capture and interactively browse the traffic running on a computer network.
+PART A: Capturing Packets
+
+Capture and analyze ICMP packets using Wireshark for the Ethernet0 interface after sending a ping to Google's domain name server (DNS) in Windows PowerShell.
+Show Steps
+PART B: Saving Packets
+
+Save the captured ICMP packets as a file named icmp in the Documents folder.
+Show Steps
+Lab Summary
+Now, you are equipped with the knowledge and skills to understand ICMP packets.
+
+Submit your task, and after that, you can perform some additional tasks/activities given below:
+
+    Analyze packets of different protocols such as Transmission Control Protocol (TCP), User Datagram Protocol (UDP), Hypertext Transfer Protocol (HTTP), and more.
+    Select various packets captured in Wireshark and explore their details in the Packet details pane.
+
+Solution Video
+video button press enter to play video
+Lesson
+Enumeration and Sniffing
+Packet Capture
+Exam Objectives
+4. Network and Perimeter Hacking
+4.1. Sniffing
